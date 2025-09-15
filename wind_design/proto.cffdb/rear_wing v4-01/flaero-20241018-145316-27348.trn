@@ -1,0 +1,155 @@
+Transcript Start Time:  Fri Oct 18 14:53:16 2024
+ 
+Current Directory: "C:\Users\tehar\gradu\proto.cffdb\rear_wing v4-01"
+
+              Welcome to Fluent Aero 2024 R2
+
+              Copyright 1987-2024 ANSYS, Inc. All Rights Reserved.
+              Unauthorized use, distribution or duplication is prohibited.
+              This product is subject to U.S. laws governing export and re-export.
+              For full Legal Notice, see documentation.
+
+Build Time: May 13 2024 11:07:43 EST  Build Id: 10192  
+ 
+Launching the Solver for 1 CPUs...
+ - Loading Aero...
+| - Initializing addon module
+| Opening library "C:\\PROGRA~1\\ANSYSI~1\\ANSYSS~1\\v242\\fluent\\bin\\..\\fluent24.2.0\\addons\\fensapice\\win64\\3ddp_host\\libudf"...
+ - Loading case file...
+| Multicore SMT processors detected. Processor affinity set!
+| Reading "C:/Users/tehar/gradu/proto.cffdb/rear_wing v4-01//rear_wing v4.step"...
+| Buffering for file scan...
+| Error: Invalid section id: www.steptools.com
+| 
+| Error: Error reading "C:/Users/tehar/gradu/proto.cffdb/rear_wing v4-01//rear_wing v4.step".
+| 
+| Error: api-get-var: the object is not active
+| Error Object: setup/general/solver/time
+ - Sync data model
+Done.
+| - Initializing DM / residuals
+
+Nothing to display
+Solver loaded.
+
+Syncing display units...
+
+
+******************************
+ Fluent Aero Project
+******************************
+ Project    : proto
+ Simulation : rear_wing v4-01
+ Session    : RemoteSession1
+******************************
+
+| ***********************************
+|  Fluent Aero Project
+| ***********************************
+|  Project    : proto
+|  Simulation : rear_wing v4-01
+|  Session    : RemoteSession1
+| ***********************************
+
+
+------------------------------------------------------------
+-                  Simulation Domain Type                  -
+------------------------------------------------------------
+Fluent Aero has been set to use a Freestream domain type.
+
+- The following boundary zones have been detected:
+  > Freestream Inlet (type: pressure-far-field)
+    - None 
+
+*** WARNING ***: 
+Freestream Inlet was not auto detected or did not meet type requirements. 
+Please set up manually before calculating.
+
+  > Freestream Outlet, not required (type: pressure-outlet):
+    - None
+
+- The Domain Type will be set to Freestream, 
+  and the group will be created in Component Groups
+-----------------------------------------------------------
+
+
+Error: remote/session/scheme-eval/eval:UNKNOWN: An error occurred in the server while evaluating the Scheme expression:
+Error Object: ()
+| Setting Operating Pressure to 0 Pa
+| Setting Reference Pressure to 101325 Pa
+| Setting Standard Initialization Pressure to 101325 Pa
+| Error: CAR: invalid argument [1]: wrong type [not a pair]
+| 
+(cx-gui-do cx-activate-item "Information*OK")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame3(Design Points)")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame4(Results)")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame4(Results)*Table1*Table3(Quick-View)*PushButton1(Mesh)")
+(cx-gui-do cx-activate-item "MenuBar*PopupMenuContour*All Boundaries")
+
+Nothing to display
+(cx-gui-do cx-activate-item "Information*OK")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame5(Learning and Support)")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame2(Project)")
+(cx-gui-do cx-activate-item "MenuBar*FileMenu*Import File...")
+(cx-gui-do cx-set-file-dialog-entries "Select File" '( "rear_wing v4.step") "Select Files (*.*)")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "rear_wing v4-01 (loaded)|Setup|Geometric Properties"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "rear_wing v4-01 (loaded)|Setup|Geometric Properties"))
+(cx-gui-do cx-activate-item "NavigationPane*List_Tree1")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "rear_wing v4-01 (loaded)|Setup|Geometric Properties"))
+(cx-gui-do cx-activate-item "Question*OK")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "rear_wing v4-01 (loaded)|Setup|Airflow Physics"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "rear_wing v4-01 (loaded)|Setup|Airflow Physics"))
+(cx-gui-do cx-activate-item "NavigationPane*List_Tree1")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "rear_wing v4-01 (loaded)|Setup|Airflow Physics"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "rear_wing v4-01 (loaded)|Setup|Airflow Physics"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "rear_wing v4-01 (loaded)|Setup|Airflow Physics"))
+(cx-gui-do cx-activate-item "NavigationPane*List_Tree1")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "rear_wing v4-01 (loaded)|Setup|Airflow Physics"))
+(cx-use-window-id 51)
+(cx-use-window-id 51)
+(cx-set-camera '(0 8.55464 0) '(0 0 0) '(0.236418 0 0.971651) 3.42186 3.42186 "perspective")
+
+(cx-use-window-id 51)
+(cx-set-camera '(0 9.11108 0) '(0 0 0) '(-0.109794 0 0.993954) 3.64443 3.64443 "perspective")
+
+(cx-use-window-id 51)
+(cx-set-camera '(0 6.77062 0) '(0 0 0) '(-0.893554 0 0.448956) 2.70825 2.70825 "perspective")
+
+(cx-use-window-id 51)
+(cx-set-camera '(0 7.10604 0) '(0 0 0) '(-0.902885 0 -0.429882) 2.84242 2.84242 "perspective")
+
+(cx-use-window-id 51)
+(cx-set-camera '(0 7.07716 0) '(0 0 0) '(-0.688265 0 -0.725459) 2.83086 2.83086 "perspective")
+
+(cx-use-window-id 51)
+(cx-use-window-id 51)
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame2(Project)*Table1*Table3(Workspaces)*PushButton3(Options)")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame2(Project)*Table1*Table3(Workspaces)*PushButton3(Options)")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list ))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "rear_wing v4-01 (loaded)|Solution|Solve"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "rear_wing v4-01 (loaded)|Solution|Solve"))
+(cx-gui-do cx-activate-item "NavigationPane*List_Tree1")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "rear_wing v4-01 (loaded)|Solution|Solve"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "rear_wing v4-01 (loaded)|Solution|Solve"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "rear_wing v4-01 (loaded)|Solution|Files"))
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "rear_wing v4-01 (loaded)|Solution|Files"))
+(cx-gui-do cx-activate-item "NavigationPane*List_Tree1")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*List_Tree1" (list "rear_wing v4-01 (loaded)|Solution|Files"))
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame3(Design Points)")
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame3(Design Points)*Table1*Table3(Input Table)*PushButton1(Add DP)")
+
+Error: Before adding a Design Point, you must create the Design Point Table
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame3(Design Points)*Table1*Table3(Input Table)*PushButton1(Add DP)")
+
+Error: Before adding a Design Point, you must create the Design Point Table
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame3(Design Points)*Table1*Table3(Input Table)*PushButton1(Add DP)")
+
+Error: Before adding a Design Point, you must create the Design Point Table
+(cx-gui-do cx-activate-item "Ribbon*Frame1*Frame3(Design Points)*Table1*Table3(Input Table)*PushButton1(Add DP)")
+
+Error: Before adding a Design Point, you must create the Design Point Table
+/exit y
+(cx-gui-do cx-activate-item "Question*Cancel")
+Transcript Stop Time:  Fri Oct 18 14:57:15 2024
+ 
+Total Transcript Time: 3 Minute 59 Second.

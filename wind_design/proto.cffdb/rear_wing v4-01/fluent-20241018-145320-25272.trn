@@ -1,0 +1,125 @@
+Auto-Transcript Start Time:  14:53:20, 18 Oct 2024 대한민국 표준시 
+Current Directory: "C:\Users\tehar\gradu\proto.cffdb\rear_wing v4-01"
+Information: The server has started and is running.
+
+              Welcome to ANSYS Fluent 2024 R2
+
+              Copyright 1987-2024 ANSYS, Inc. All Rights Reserved.
+              Unauthorized use, distribution or duplication is prohibited.
+              This product is subject to U.S. laws governing export and re-export.
+              For full Legal Notice, see documentation.
+
+Build Time: May 13 2024 11:21:01 EST  Build Id: 10192  
+Information: A new client connected with server.
+
+********************************************************************
+************************ Clients Connected *************************
+********************************************************************
+1. Connected from 192.168.0.5.
+********************************************************************
+********************************************************************
+ 
+Connected License Server List:	<Shared_Web_License_Server>
+
+*********************************************
+Info: Your license enables 4-way parallel execution.
+For faster simulations, please start the application with the appropriate parallel options.
+*********************************************
+
+
+     --------------------------------------------------------------
+     This is a student version of ANSYS FLUENT. Usage of this product
+     license is limited to the terms and conditions specified in your ANSYS
+     license form, additional terms section.
+     --------------------------------------------------------------
+Host spawning Node 0 on machine "DESKTOP-B9RVQNP" (win64).
+
+---------------------------------------------------------------------------------------
+ID    Hostname         Core  O.S.         PID    Vendor                               
+---------------------------------------------------------------------------------------
+n0    DESKTOP-B9RVQNP  1/12  Windows-x64  21212  AMD Ryzen 5 5600X 6-Core Processor   
+host  DESKTOP-B9RVQNP        Windows-x64  3220   AMD Ryzen 5 5600X 6-Core Processor   
+
+MPI Option Selected: intel
+---------------------------------------------------------------------------------------
+
+Cleanup script file is C:\\Users\\tehar\\gradu\\proto.cffdb\\rear_wing v4-01\\cleanup-fluent-DESKTOP-B9RVQNP-3220.bat
+
+ +------------------------------------------------------------------+
+ |                    ANSYS Product Improvement                     |
+ |                                                                  |
+ |   ANSYS Product Improvement Program helps improve ANSYS          |
+ |   products. Participating in this program is like filling out a  |
+ |   survey. Without interrupting your work, the software reports   |
+ |   anonymous usage information such as errors, machine and        |
+ |   solver statistics, features used, etc. to ANSYS. We never      |
+ |   use the data to identify or contact you.                       |
+ |   The data does NOT contain:                                     |
+ |   - Any personally identifiable information including names,     |
+ |     IP addresses, file names, part names, etc.                   |
+ |   - Any information about your geometry or design specific       |
+ |     inputs.                                                      |
+ |   You can stop participation at any time. To change your         |
+ |   selection go to Help >> ANSYS Product Improvement Program      |
+ |   in the GUI.                                                    |
+ |   For more information about the ANSYS Privacy Policy, please    |
+ |   check: http://www.ansys.com/privacy                            |
+ |                                                                  |
+ +------------------------------------------------------------------+
+
+> - Initializing addon module
+
+Opening library "C:\\PROGRA~1\\ANSYSI~1\\ANSYSS~1\\v242\\fluent\\bin\\..\\fluent24.2.0\\addons\\fensapice\\win64\\3ddp_host\\libudf"...
+
+
+
+Multicore SMT processors detected. Processor affinity set!
+Reading "C:/Users/tehar/gradu/proto.cffdb/rear_wing v4-01//rear_wing v4.step"...
+Buffering for file scan...
+
+
+Error: Invalid section id: www.steptools.com
+Error Object: #f
+
+Error: Error reading "C:/Users/tehar/gradu/proto.cffdb/rear_wing v4-01//rear_wing v4.step".
+Error Object: #f
+
+Error: api-get-var: the object is not active
+Error Object: setup/general/solver/time
+
+- Initializing DM / residuals
+
+
+
+
+
+
+
+
+
+***********************************
+ Fluent Aero Project
+***********************************
+ Project    : proto
+ Simulation : rear_wing v4-01
+ Session    : RemoteSession1
+***********************************
+
+
+
+Setting Operating Pressure to 0 Pa
+Setting Reference Pressure to 101325 Pa
+Setting Standard Initialization Pressure to 101325 Pa
+
+
+
+Error: CAR: invalid argument [1]: wrong type [not a pair]
+Error Object: #f
+(exit-server)exitserver
+Shutting down Server...
+Information: Client disconnectedServices Shutdown...Done.
+Server Shutdown...Done.
+Queue Cleared...Done.
+Shutdown Complete.
+Auto-Transcript Stop Time:  14:57:16, 18 Oct 2024 대한민국 표준시 
+Total Transcript Time: 3 Minute 56 Second.

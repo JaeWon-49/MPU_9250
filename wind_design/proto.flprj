@@ -1,0 +1,50 @@
+<Project type="object" class="PFolder">
+    <URL class="string" value=""/>
+    <Metadata type="object" class="ansys::Project::MetadataHoof">
+        <FormatVersion class="int" value="2"/>
+        <ReleaseID class="string" value="24.2"/>
+        <Subclass class="string" value="SimProject"/>
+        <ProjectStoragePolicy::FolderEnabled class="string" value="true"/>
+        <ProjectStoragePolicy::FolderName class="string" value=""/>
+        <ProjectStoragePolicy::FolderSuffix class="string" value=".cffdb"/>
+        <ProjectStoragePolicy::SimFolder class="string" value=""/>
+        <ProjectType class="string" value="SimProject"/>
+        <CurrentSimulation class="string" value="LINK:rear_wing v4-01/"/>
+        <PItem::displayOrder class="string" value="rear_wing v4,rear_wing v4-01"/>
+        <Project::displayColumns class="string" value="Name"/>
+        <Project::displayAllFiles class="int" value="0"/>
+        <Project::displayHidden class="int" value="0"/>
+        <Project::displayFilenames class="int" value="0"/>
+        <Project::displaySorted class="int" value="0"/>
+        <Project::sortColumn class="int" value="0"/>
+    </Metadata>
+    <rear_wing_v4-01 type="object" class="PFolder" displayName="rear_wing v4-01">
+        <URL class="string" value="./rear_wing v4-01/"/>
+        <Subclass class="string" value="Simulation"/>
+        <Metadata type="object" class="ansys::Project::MetadataHoof">
+            <SimulationType class="string" value="ANSYS_AERO_WORKFLOW"/>
+            <ReleaseID class="string" value="24.2"/>
+            <PItem::displayOrder class="string" value="rear_wing v4.step"/>
+            <PItem::Expanded class="int" value="1"/>
+        </Metadata>
+        <rear_wing_v4.step type="object" class="PFile" displayName="rear_wing v4.step">
+            <URL class="string" value="./rear_wing v4.step"/>
+            <Metadata type="object" class="ansys::Project::MetadataHoof">
+                <PItem::FileTime class="int" value="655488972"/>
+                <DataType class="string" value="Result"/>
+                <CaseType class="string" value="fluent-cas"/>
+                <ResultType class="string" value=""/>
+            </Metadata>
+        </rear_wing_v4.step>
+        <Input type="object" class="PFolder">
+            <URL class="string" value=""/>
+            <Metadata type="object" class="ansys::Project::MetadataHoof">
+                <PItem::Hidden class="int" value="1"/>
+            </Metadata>
+            <Case type="object" class="PLink">
+                <Target class="string" value="/rear_wing v4-01/rear_wing v4.step"/>
+                <Metadata type="object" class="ansys::Project::MetadataHoof"/>
+            </Case>
+        </Input>
+    </rear_wing_v4-01>
+</Project>
